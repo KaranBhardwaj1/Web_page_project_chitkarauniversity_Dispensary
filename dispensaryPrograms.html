@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="style.css" rel="stylesheet">
+    <title>Dispensary Programs</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #2c6b2f;
+            color: white;
+            text-align: center;
+            padding: 0px 0;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        nav a:hover {
+            background-color: #575757;
+        }
+        section {
+            padding: 20px;
+        }
+        .program-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin: 20px 0;
+            padding: 15px;
+        }
+        .program-card h3 {
+            color: #2c6b2f;
+        }
+        .program-card p {
+            font-size: 16px;
+        }
+        .contact-form {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-top: 40px;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .contact-form button {
+            background-color: #2c6b2f;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        .contact-form button:hover {
+            background-color: #4f9c4a;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo">
+                <div class="logo"></div>
+            </div>
+            
+            <div class="anchor-tags">
+                <a href="home.html">Home</a>
+                <a href="form.html">Patient Registration</a>
+                <a href="emergency.html">Emergency</a>
+                <a href="contactus.html">Contact Us</a>
+            </div>
+            <div class="nav-search">
+
+                <input placeholder="Seach medicines ">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <div class="nav-signin">
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <h4><a href="login.html">Log In</a></h4>
+            </div>
+        </div>
+
+        <div class="panel">
+                <div class="panel-icon">
+                    <i class="fa-solid fa-bars"></i>
+                    <p>All</p>
+                </div>
+            
+            <div class="panel-opp">
+                <a href="about_us.html">ABOUT US</a>
+                <!-- <a>OUR INSTITUTIONS</a> -->
+                <a href="dispensaryPrograms.html">DISPENSARY PROGRAMS</a>
+                <a href="dispensarymanagement.html">HEALTH MANAGEMENT PROGRAMS</a>
+                <a href="events in  dispencery.html">EVENTS</a>
+                <a href="help.html">HELP</a>
+                </div>
+
+        </div>
+        
+        <h1>Welcome to Our Dispensary Programs</h1>
+        <p>Explore our exclusive programs for medical marijuana, loyalty rewards, and more!</p>
+    </header>
+
+    <section id="programs">
+        <h2>Our Dispensary Programs</h2>
+        
+        <div class="program-card">
+            <h3>Medical Marijuana Program</h3>
+            <p>Our medical marijuana program provides patients with access to high-quality cannabis products under the guidance of healthcare professionals. We offer discounts, consultations, and personalized recommendations.</p>
+        </div>
+        
+        <div class="program-card">
+            <h3>Loyalty Rewards Program</h3>
+            <p>Sign up for our Loyalty Rewards Program to earn points with every purchase. Redeem your points for discounts, special offers, and exclusive products. The more you shop, the more you save!</p>
+        </div>
+
+        <div class="program-card">
+            <h3>Veteran & Senior Discounts</h3>
+            <p>We offer special discounts for veterans and seniors to show our appreciation for their service and commitment. Speak to our staff to find out how you can benefit from these discounts.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-form">
+        <h2>Contact Us</h2>
+        <p>If you have any questions about our dispensary programs or need assistance, please don't hesitate to get in touch with us.</p>
+        <form action="submit_form.php" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Our Dispensary. All Rights Reserved.</p>
+        <p>123 Dispensary St, City, State, Zip</p>
+    </footer>
+</body>
+</html>
+
+</body>
+</html>

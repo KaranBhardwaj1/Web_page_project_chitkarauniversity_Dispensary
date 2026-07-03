@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Home</title>
+    <link href="style.css" rel="stylesheet">
+    <style>
+        *{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+
+.navbar{
+    height: 120px;
+    width: 100%;
+    background-color:darkgrey;
+    margin-right: 50px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.anchor-tags a{
+    margin: 15px;
+    padding: 20px;
+    color: black;
+    text-decoration: none;
+    font-size: 19px;
+    
+    
+}
+
+a:hover{
+    text-decoration: underline;
+    color:blue;
+}
+
+.logo{
+    background-image: url("https://www.chitkara.edu.in/chitkara-university-logo.png");
+    background-size: cover;
+    width: 244px;
+    height: 81px;
+}
+
+.anchor-tags{
+    display: flex;
+    color: black;
+    
+}
+/* search */
+.nav-search{
+    display: flex;
+    height: 30px;
+    padding: 35px;
+    
+}
+
+.search-icon{
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+}
+
+.profile-icon{
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.7rem;
+}
+
+.nav-signin{
+    padding: 30px;
+}
+
+h4{
+    padding-right: 8px;
+    
+}
+.moving-frame
+    {
+      margin: 0;
+      height: 500px;
+      width: 100%;
+      background: url("https://www.chitkarauniversity.edu.in/wp-content/themes/chitkara/images/home-banner/jan24/world-univ-ranking-banner-desk.webp") repeat-x; 
+      background-size: cover;
+      animation: moveBackground 10s linear infinite;
+    }
+
+    /* Create the animation for the moving background */
+    @keyframes moveBackground {
+      0% {
+        background-position: 0 0;
+      }
+      100% {
+        background-position: 100% 0;
+      }
+    }
+    h1{
+        text-align: center;
+    }
+    p{
+        text-align: center;
+    }
+
+</style>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo">
+                <div class="logo"></div>
+            </div>
+            <div class="anchor-tags">
+                <a href="home.html">Home</a>
+                <a href="https://www.chitkara.edu.in/can/">Alumni</a>
+                <a href="https://csoethp.codebrigade.in/">ChalkERP</a>
+                <a href="contactus.html">Contact Us</a>
+                <a href="https://www.chitkara.edu.in/events/">Events</a>
+            </div>
+            <div class="nav-search">
+
+                <input placeholder="Seach medicines ">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <div class="nav-signin">
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <h4><a href="login.html">Log In</a></h4>
+            </div>
+        </div>
+        <div class="nav-bar"></div>
+    <div class="panel">
+      <div class="panel-icon">
+          <i class="fa-solid fa-bars"></i>
+          <p>All</p>
+      </div>
+  
+  <div class="panel-opp">
+      <a href="about_us.html">ABOUT US</a>
+      <a>OUR INSTITUTIONS</a>
+      <a href="dispensaryPrograms.html">DISPENSARY PROGRAMS</a>
+      <a href="dispensarymanagement.html">HEALTH MANAGEMENT PROGRAMS</a>
+      <a href="events in  dispencery.html">EVENTS</a>
+      <a href="help.html">HELP</a>
+      </div><br>
+    </header>
+    
+    <div class="moving-frame">
+
+    </div>
+    <br>
+    <h1>CHITKARA DEGREE OPENS DOORS. WIDE.</h1>
+        <p>At Chitkara University, there is an intensive focus on getting each and every student industry ready. With more than 1500 recruiters visiting our campus every year, our graduates have the support, resources and facilities they need in a constantly changing world and job market.</p>
+        <div class="campanylogo">
+            <div class="img" ><img src="https://www.chitkarauniversity.edu.in/wp-content/themes/chitkara/images/recruiters/Adani.svg"></div>
+            <div class="img" ><img src="https://www.chitkarauniversity.edu.in/wp-content/themes/chitkara/images/recruiters/Aditya-Birla.svg"></div>
+            <div class="img" ><img src="https://www.chitkarauniversity.edu.in/wp-content/themes/chitkara/images/recruiters/Adobe.svg"></div>
+            <div class="img" ><img src="https://www.chitkarauniversity.edu.in/wp-content/themes/chitkara/images/recruiters/Amazon.svg"></div>
+            <div class="img" ><img src="https://www.chitkarauniversity.edu.in/wp-content/themes/chitkara/images/recruiters/Deloitte.svg"></div>
+            <div class="img" ><img src="https://www.chitkarauniversity.edu.in/wp-content/themes/chitkara/images/recruiters/DLF.svg"></div>
+            <div class="img" ><img src="https://www.chitkarauniversity.edu.in/wp-content/themes/chitkara/images/recruiters/Godrej.png"></div>
+            <div class="img" ><img src="https://www.chitkarauniversity.edu.in/wp-content/themes/chitkara/images/recruiters/Infosys-2.svg"></div>
+            <div class="img" ><img src="https://www.chitkarauniversity.edu.in/wp-content/themes/chitkara/images/recruiters/Google.svg"></div>
+            <div class="img" ><img src="https://www.chitkarauniversity.edu.in/wp-content/themes/chitkara/images/recruiters/Microsoft.svg"></div>
+            <div class="img"><img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/recruiters/Tata-Group.svg"></div>
+            <div class="img"><img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/recruiters/Reliance.svg"></div>
+            <div class="img"><img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/recruiters/Wipro.png"></div>
+            <div class="img"><img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/recruiters/Mahindra.svg"></div>
+            <div class="img"><img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/recruiters/Hero.png"></div>
+            <div class="img"><img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/recruiters/Fortis.svg"></div>
+            <div class="img"><img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/recruiters/Zomato.png"></div>
+            <div class="img"><img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/recruiters/HDFC.svg"></div>
+        </div>
+        <br><br>
+        <footer>
+            <div class="foot-panel">
+                Back to top
+            </div>
+            <div class="foot-panel2">
+                <ul>
+                    <p>CHITKARA UNIVERSITY(HIMACHAL PRADESH)</p>
+        
+                        
+                    <p>ADMISSIONS OFFICE</p>
+                        
+                        <h5>Unit No. A 201-202</h5>
+                        <h5>Elante Mall Office Complex
+                        Industrial Area Phase 1</h5>
+                        <h4> Chandigarh 160 002</h4>
+                        <p>CHITKARA INFORMATION CENTRE
+                       
+                         SCO 160-161, 
+                         Sector 9-C , Chandigarh 160 009</p>
+                        
+                </ul>
+                <ul>
+                    <p>ADMISSIONS</p>
+                    <a>Downloadable Brochures</a>
+                    <a>Important Contact Numbers</a>
+                    <a>Application Form Sale Outlets</a>
+                    <a>Admission Procedure</a>
+                    <a>Fee Structure</a>
+                    <a>International Students</a>
+                    <a>Downloadable Forms & Formats</a>
+                    <a>FAQ</a>
+                    </ul>
+                    <ul>
+                        <p>IMPORTANT INFO</p>
+                    <a>Grievance Redressal</a>
+                    <a>NIRF Report</a>
+                    <a>National Academic Depository (NAD)</a>
+                    <a>University NAD Cell</a>
+                    <a>www.vidyalakshmi.co.in</a>
+                    <a>Academic Bank of Credits (ABC)</a>
+                    <a>Request for Educational Verification</a>
+                    </ul>
+                    <ul>
+                        <p>EXPLORE</p>
+                    <a>Chitkara Educational Trust</a>
+                    <a>Chitkara University, Punjab</a>
+                    <a>Chitkara University, Himachal Pradesh</a>
+                    <a>Chitkara International School</a>
+                    <a>Chitkara Centre for Global Education</a>
+                    <a>Chitkara International College</a>
+                    <a>Chitkara School of Hospitality with NCHMCT</a>
+                    <a>Office of International Affairs</a>
+                </ul>
+                
+            </div>
+            <div class="sharing-icons">
+                <div class="facebook-icon">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>  
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+            </div>
+        </footer>
+    </body>
+    </html>

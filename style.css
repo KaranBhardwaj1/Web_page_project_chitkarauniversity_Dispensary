@@ -1,0 +1,228 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+
+.navbar{
+    height: 120px;
+    width: 100%;
+    background-color:darkgrey;
+    margin-right: 50px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.anchor-tags a{
+    margin: 10px;
+    padding: 20px;
+    color: black;
+    text-decoration: none;
+    font-size: 19px;
+    
+    
+}
+
+a:hover{
+    text-decoration: underline;
+    color:blue;
+}
+
+.logo{
+    background-image: url("https://www.chitkara.edu.in/chitkara-university-logo.png");
+    background-size: cover;
+    width: 246px;
+    height: 82px;
+   
+}
+
+.anchor-tags{
+    display: flex;
+    color: black;
+    padding-top: 10px;
+    
+    
+}
+/* search */
+.nav-search{
+    display: flex;
+    height: 30px;
+    padding: 35px;
+    
+}
+
+.search-icon{
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+}
+
+.profile-icon{
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.7rem;
+}
+
+.nav-signin{
+    padding: 30px;
+}
+
+h4{
+    padding-right: 8px;
+    text-decoration: none;
+    
+}
+h4 a{
+    color: black;
+    text-decoration: none;
+}
+
+/* PANEL */
+
+.panel{
+    height: 50px;
+    background-color: black;
+    color: white;
+    display: flex;
+    
+
+}
+
+.panel-opp a{
+    display: inline;
+    margin-left: 10px;
+    color: white;
+    text-decoration: none;
+    
+    
+}
+.panel-opp a:hover{
+    color: blue;
+    text-decoration: underline;
+}
+
+.panel-opp{
+    margin-left: 300px;
+    padding: 15px;
+   
+}
+
+.panel-icon{
+display: flex;;
+align-items: center;
+margin-left: 20px;
+}
+
+.panel-icon p{
+    margin:10px;
+}
+
+.heading{
+    height: 40px;
+    /* width: 100%; */
+    background-color: red;
+    text-align: center;
+    padding: 2px;
+}
+
+.heading h1{
+    color: black;
+    
+}
+
+/* hero section */
+
+.hero-section{
+    background-image: url("https://www.chitkarauniversity.edu.in/images/campus/campus-pic32.jpg");
+    background-size: cover;
+    height: 1000px;
+
+}
+/* dispensary pics */
+
+.dispensary-pics{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    /* background-color: #e2e7e6; */
+    padding-top: 100px;
+}
+.box{
+    border: 2px solid black;
+    height: 399px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+    border-radius: 2%;
+    
+}
+
+.box-img{
+    height: 385px;
+    background-size: cover;
+}
+
+.box h2{
+    text-align: center;
+}
+
+.foot-panel{
+    background-color:grey ;
+    color: white;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+
+}
+
+.foot-panel2{
+    background-color: black;
+    color: white;
+    height: 500px;
+    display: flex;
+}
+
+.foot-panel2 a:hover{
+    text-decoration: underline;
+    color: blue;
+}
+
+.foot-panel2 a{
+    display:block;
+    color: white;
+    font-size: 17px;
+    padding: 7px;
+}
+.foot-panel2 p{
+    font-weight: 200;
+    font-size:20px;
+    padding: 10px;
+
+}
+
+.sharing-icon{
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.9rem;
+   
+    
+}
+.facebook-icon{
+    background-color: black;
+    color: white;
+    padding-bottom: 50px; 
+    font-size: 2.2rem;
+    padding-left: 50px;
+}
+.img{
+    display: inline;
+    margin-right: 30px;
+}

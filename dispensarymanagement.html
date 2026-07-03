@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about the dispensary management programs designed to optimize your dispensary operations, including inventory management, patient records, and more.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="style.css" rel="stylesheet">
+    <title>Dispensary Management Programs</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        header {
+            background-color: red; /* Dispensary Green */
+            color: white;
+            text-align: center;
+            
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        nav a:hover {
+            background-color: #575757;
+        }
+        section {
+            padding: 20px;
+        }
+        .program-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin: 20px 0;
+            padding: 20px;
+        }
+        .program-card h3 {
+            color: #2d6a4f;
+        }
+        .program-card p {
+            font-size: 16px;
+        }
+        .contact-form {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-top: 40px;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .contact-form button {
+            background-color: #2d6a4f;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        .contact-form button:hover {
+            background-color: #4b8e6b;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="nav-logo">
+                <div class="logo"></div>
+            </div>
+            
+            <div class="anchor-tags">
+                <a href="home.html">Home</a>
+                <a href="form.html">Patient Registration</a>
+                <a href="emergency.html">Emergency</a>
+                <a href="contactus.html">Contact Us</a>
+            </div>
+            <div class="nav-search">
+
+                <input placeholder="Seach medicines ">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <div class="nav-signin">
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <h4><a href="login.html">Log In</a></h4>
+            </div>
+        </div>
+
+        <div class="panel">
+                <div class="panel-icon">
+                    <i class="fa-solid fa-bars"></i>
+                    <p>All</p>
+                </div>
+            
+            <div class="panel-opp">
+                <a href="about_us.html">ABOUT US</a>
+                <!-- <a>OUR INSTITUTIONS</a> -->
+                <a href="dispensaryPrograms.html">DISPENSARY PROGRAMS</a>
+                <a href="dispensarymanagement.html">HEALTH MANAGEMENT PROGRAMS</a>
+                <a href="events in  dispencery.html">EVENTS</a>
+                <a href="help.html">HELP</a>
+                </div>
+
+        </div>
+        <h1>Dispensary Management Programs</h1>
+        <p>Streamline your dispensary operations with our comprehensive management programs.</p>
+    </header>
+
+    <section id="inventory">
+        <div class="program-card">
+            <h3>Inventory Management Program</h3>
+            <p>Our Inventory Management Program helps dispensaries track and manage stock in real-time. With automated reorder alerts, batch tracking, and expiry date monitoring, you can ensure that your dispensary never runs out of essential products and remains compliant with regulatory standards.</p>
+        </div>
+    </section>
+
+    <section id="patient">
+        <div class="program-card">
+            <h3>Patient Management Program</h3>
+            <p>The Patient Management Program allows dispensaries to keep detailed, secure patient records, including prescriptions, medical history, and product preferences. It ensures that dispensaries meet all privacy regulations while offering personalized care to each patient.</p>
+        </div>
+    </section>
+
+    <section id="staff">
+        <div class="program-card">
+            <h3>Staff Management Program</h3>
+            <p>Our Staff Management Program simplifies employee scheduling, time tracking, and performance reviews. This program ensures your dispensary runs efficiently, and it helps you manage labor costs, compliance, and employee development effectively.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-form">
+        <h2>Contact Us</h2>
+        <p>If you have any questions or need more information about our dispensary management programs, feel free to contact us. Our team is happy to assist you.</p>
+        <form action="submit_form.php" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Dispensary Management Programs. All Rights Reserved.</p>
+        <p>123 Dispensary Rd, City, State, Zip</p>
+    </footer>
+
+</body>
+</html>
